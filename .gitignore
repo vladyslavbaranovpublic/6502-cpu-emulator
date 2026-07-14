@@ -1,0 +1,9 @@
+/build/
+/.vs/
+/*.VC.db
+/*.VC.VC.opendb
+*.user
+
+
+/x64/
+/6502_cpu.7A4E20B8/
